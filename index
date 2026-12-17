@@ -337,4 +337,5 @@ function periodRange(){
   return perHalf==='1'
     ?{from:`${ym}-01`,to:`${ym}-15`,label:`Periode 1: 1–15 ${BULAN[perM-1]} ${perY}`,key:`Periode-1_${ym}`}
     :{from:`${ym}-16`,to
-    
+
+
